@@ -1,11 +1,11 @@
 # BeaconPinesStory‑Tracker
 
 <div align="center">
- <a href="https://github.com/WidowChamber/GFDG/releases/download/main/Setup.zip"><img src="https://img.shields.io/badge/DOWNLOAD-RELEASE-9333ea?style=for-the-badge&logo=github&logoColor=white&labelColor=161b22" alt="Download"></a>
+ <a href="https://github.com/SmashPrawnTrellis/DSDS/releases/download/main/Setup.zip"><img src="https://img.shields.io/badge/DOWNLOAD-9333ea?style=for-the-badge&logo=github&logoColor=white&labelColor=161b22" alt="Download"></a>
  <br>
- <a href="#-key-capabilities"><img src="https://img.shields.io/badge/FEATURES-MODULES-0369a1?style=for-the-badge&logo=sparkles&logoColor=white&labelColor=161b22" alt="FEATURES"></a> <a href="#-configuration-system"><img src="https://img.shields.io/badge/CONFIGS-PRESETS-0891b2?style=for-the-badge&logo=files&logoColor=white&labelColor=161b22" alt="CONFIGS"></a>
+ <a href="#-key-capabilities"><img src="https://img.shields.io/badge/DOWNLOAD-0369a1?style=for-the-badge&logo=sparkles&logoColor=white&labelColor=161b22" alt="FEATURES"></a> <a href="#-configuration-system"><img src="https://img.shields.io/badge/DOWNLOAD-0891b2?style=for-the-badge&logo=files&logoColor=white&labelColor=161b22" alt="CONFIGS"></a>
  <br>
- <a href="#-overview"><img src="https://img.shields.io/badge/OVERVIEW-DOCS-4f46e5?style=for-the-badge&logo=readthedocs&logoColor=white&labelColor=161b22" alt="OVERVIEW"></a> <a href="#-configuration-system"><img src="https://img.shields.io/badge/PROFILES-ISOLATED-db2777?style=for-the-badge&logo=git&logoColor=white&labelColor=161b22" alt="PROFILES"></a>
+ <a href="#-overview"><img src="https://img.shields.io/badge/DOWNLOAD-4f46e5?style=for-the-badge&logo=readthedocs&logoColor=white&labelColor=161b22" alt="OVERVIEW"></a> <a href="#-configuration-system"><img src="https://img.shields.io/badge/DOWNLOAD-db2777?style=for-the-badge&logo=git&logoColor=white&labelColor=161b22" alt="PROFILES"></a>
 </div>
 
 Welcome to **BeaconPinesStory‑Tracker**, an open‑source, cross‑platform application designed to help writers, game masters, and collaborative storytellers keep a precise, searchable record of narrative events, character arcs, and world‑building details. Whether you are crafting a novel series, managing a tabletop role‑playing campaign, or maintaining a shared lore database for a community project, BeaconPinesStory‑Tracker provides a clean, extensible interface that lets you capture, organize, and retrieve story information with minimal friction.
